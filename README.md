@@ -43,4 +43,4 @@ This is a learning project — contributions, issues and PRs are welcome. Sugges
 
 ## License
 
-This project is intended for learning. Consider using an MIT license for contributions; add a LICENSE file if you want to apply one.
+This project is intended for learning. Consider using an MIT license for contributions.
